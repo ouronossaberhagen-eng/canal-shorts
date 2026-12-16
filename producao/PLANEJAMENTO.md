@@ -10,7 +10,7 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 | 04 | qua 23/12/2026 | Minecraft: o monstro que nasceu de um modelo de porco errado | voxels | a verificar |
 | 05 | sex 25/12/2026 | Código Konami: o atalho de teste que ficou no jogo | controle e botões gigantes | a verificar |
 | 06 | seg 28/12/2026 | Pac-Man: cada fantasma persegue de um jeito | labirinto visto de cima, com setas | a verificar |
-| 07 | qua 30/12/2026 | Bastidor do Magic Zone: zonas que mudam as regras | cartas e zonas | depende de informação do Ouronos |
+| 07 | qua 30/12/2026 | Bastidor do Magic Zone: zonas que mudam as regras | cartas e zonas | a produzir, roteiro em HISTORIA_MAGIC_ZONE.md |
 | 08 | sex 01/01/2027 | Street Fighter II: o combo que nasceu sem querer | luta em silhueta, linha do tempo de quadros | a verificar |
 | 09 | seg 04/01/2027 | Resident Evil: a porta que escondia o carregamento | porta 3D em primeira pessoa | a verificar |
 | 10 | qua 06/01/2027 | GTA: o bug da polícia que mudou o projeto | cidade vista de cima | a verificar |
@@ -45,7 +45,7 @@ Um por mês, separado dos shorts (a tarefa dos shorts não mexe nesta tabela). O
 
 | Nº | Data | Tema | Parte do Ouronos | Status |
 |---|---|---|---|---|
-| L01 | sáb 16/01/2027, 16h | 5 limites que criaram clássicos dos games | uma história real do Magic Zone em que um limite virou mecânica | a produzir |
+| L01 | sáb 16/01/2027, 16h | 5 limites que criaram clássicos dos games | a rotação de zonas do Magic Zone, em HISTORIA_MAGIC_ZONE.md | a produzir |
 
 - Formato: 1920x1080, 30 fps, 5 a 7 minutos, arquivo menor que 90 MB, em `videos/longo_LNN_tema_vX.Y.mp4`.
 - Estrutura: gancho de 15 segundos, 4 ou 5 blocos com capítulos, bastidor do Ouronos, chamada para o Magic Zone no fim.
