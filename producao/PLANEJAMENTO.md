@@ -30,8 +30,8 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 - Se algo falhar, não publicar versão pela metade: avisar.
 - A cada 6 vídeos, olhar os números no Metricool e ajustar temas, duração e horário.
 
-## Regra de aprovação (opção A)
-Nenhum vídeo é agendado ou publicado sem o ok do Ouronos para aquele vídeo. Sem resposta, não posta.
+## Regra de aprovação (opção B, automático)
+Autorizado pelo Ouronos em 16/12/2026: o vídeo que passar em todas as checagens é agendado sem esperar resposta, com pelo menos 24 horas de antecedência (normalmente 48). O Ouronos recebe o vídeo e pode cancelar até a hora do post. Se alguma checagem falhar, não agenda e avisa.
 
 ## Novidade do mês
 Todo dia 27 o planejamento do mês seguinte é renovado sozinho, sempre com algo novo: temas inéditos e uma novidade de formato (quadro, técnica visual ou tipo de roteiro) que o canal ainda não usou.
