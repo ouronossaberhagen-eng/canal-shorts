@@ -29,3 +29,6 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 - Não mexer no trailer do Magic Zone: ele está na página do itch.io.
 - Se algo falhar, não publicar versão pela metade: avisar.
 - A cada 6 vídeos, olhar os números no Metricool e ajustar temas, duração e horário.
+
+## Regra de aprovação (opção A)
+Nenhum vídeo é agendado ou publicado sem o ok do Ouronos para aquele vídeo. Sem resposta, não posta.
