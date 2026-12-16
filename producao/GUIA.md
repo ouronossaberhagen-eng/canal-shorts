@@ -16,6 +16,7 @@
 - Nada importante no quinto de baixo da tela nem na borda direita (botões do YouTube).
 
 ## Voz
+- REGRA FIXA: todos os vídeos usam a voz sintética abaixo. O Ouronos não grava narração. Nunca pedir a voz dele nem sugerir gravação.
 - Kokoro multi-lang v1.0 (Apache 2.0), voz 43 (pm_alex), velocidade 1.08, lang pt-br.
 - `pip install sherpa-onnx==1.12.40` (versões mais novas falharam em português).
 - Modelo: https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-multi-lang-v1_0.tar.bz2

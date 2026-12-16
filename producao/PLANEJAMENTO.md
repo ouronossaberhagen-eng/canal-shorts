@@ -50,6 +50,6 @@ Um por mês, separado dos shorts (a tarefa dos shorts não mexe nesta tabela). O
 - Formato: 1920x1080, 30 fps, 5 a 7 minutos, arquivo menor que 90 MB, em `videos/longo_LNN_tema_vX.Y.mp4`.
 - Estrutura: gancho de 15 segundos, 4 ou 5 blocos com capítulos, bastidor do Ouronos, chamada para o Magic Zone no fim.
 - Não é colagem de shorts: cada bloco precisa de roteiro ampliado, contexto novo e cenas horizontais próprias.
-- Narração do Ouronos sempre que ele gravar; sem gravação, a voz do guia. Nunca inventar história dele.
+- Narração sempre com a voz do guia, nunca com a voz do Ouronos. Nunca inventar história dele.
 - Aprovação: o longo só é agendado com o ok do Ouronos para aquele vídeo.
 - Na renovação mensal (dia 27), preencher também a linha do longo do mês seguinte, com tema ligado aos shorts que foram melhor, sempre em um sábado entre os dias 15 e 21. Contar no limite de 20 posts do Metricool.
