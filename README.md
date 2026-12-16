@@ -1,1 +1,10 @@
 # canal-shorts
+
+Vídeos e material de produção do canal [Ouronos](https://www.youtube.com/@ouronosdev): curiosidades de videogame contadas por quem faz videogame.
+
+| Nº | Vídeo | Tema | Versão |
+|---|---|---|---|
+| 01 | `videos/short_01_space_invaders_v1.0.mp4` | Space Invaders: a dificuldade que nasceu de um limite | 1.0 |
+| 02 | `videos/short_02_silent_hill_nevoa_v1.0.mp4` | Silent Hill: a névoa que escondia um problema | 1.0 |
+
+Guia para produzir os próximos: [`producao/GUIA.md`](producao/GUIA.md)
