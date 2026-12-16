@@ -32,3 +32,10 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 
 ## Regra de aprovação (opção A)
 Nenhum vídeo é agendado ou publicado sem o ok do Ouronos para aquele vídeo. Sem resposta, não posta.
+
+## Novidade do mês
+Todo dia 27 o planejamento do mês seguinte é renovado sozinho, sempre com algo novo: temas inéditos e uma novidade de formato (quadro, técnica visual ou tipo de roteiro) que o canal ainda não usou.
+
+| Mês | Novidade | Resultado |
+|---|---|---|
+| dez/2026 | Estreia: limites que viraram mecânica (pixel art 2D e 3D estilo PS1) | em andamento |
