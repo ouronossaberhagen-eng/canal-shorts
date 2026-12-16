@@ -39,3 +39,17 @@ Todo dia 27 o planejamento do mês seguinte é renovado sozinho, sempre com algo
 | Mês | Novidade | Resultado |
 |---|---|---|
 | dez/2026 | Estreia: limites que viraram mecânica (pixel art 2D e 3D estilo PS1) | em andamento |
+
+## Vídeo longo do mês
+Um por mês, separado dos shorts (a tarefa dos shorts não mexe nesta tabela). Objetivo: somar horas assistidas e mostrar quem faz os jogos.
+
+| Nº | Data | Tema | Parte do Ouronos | Status |
+|---|---|---|---|---|
+| L01 | sáb 16/01/2027, 16h | 5 limites que criaram clássicos dos games | uma história real do Magic Zone em que um limite virou mecânica | a produzir |
+
+- Formato: 1920x1080, 30 fps, 5 a 7 minutos, arquivo menor que 90 MB, em `videos/longo_LNN_tema_vX.Y.mp4`.
+- Estrutura: gancho de 15 segundos, 4 ou 5 blocos com capítulos, bastidor do Ouronos, chamada para o Magic Zone no fim.
+- Não é colagem de shorts: cada bloco precisa de roteiro ampliado, contexto novo e cenas horizontais próprias.
+- Narração do Ouronos sempre que ele gravar; sem gravação, a voz do guia. Nunca inventar história dele.
+- Aprovação: o longo só é agendado com o ok do Ouronos para aquele vídeo.
+- Na renovação mensal (dia 27), preencher também a linha do longo do mês seguinte, com tema ligado aos shorts que foram melhor, sempre em um sábado entre os dias 15 e 21. Contar no limite de 20 posts do Metricool.
