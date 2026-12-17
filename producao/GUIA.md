@@ -31,3 +31,18 @@ Os caminhos dentro dos scripts são da máquina onde foram feitos; ajuste antes 
 ## Publicação
 - Arquivo em `videos/short_NN_tema_vX.Y.mp4`. Se refizer, suba a versão no nome.
 - Agendamento pelo Metricool, tipo short, categoria GAMING, não destinado a crianças.
+
+## Crescimento (views e inscritos)
+Ponto de partida em 17/12/2026: short 01 com 842 visualizações em menos de 1 dia e 1 inscrito. Alcance bom, conversão em inscrito baixa. Por isso:
+- Gancho: a primeira frase já traz a surpresa, com movimento na tela desde o quadro 1. Nada de "você sabia" nem apresentação.
+- Convite para se inscrever: só visual, texto curto por cerca de 2 segundos no terço final (ex.: "Inscreva-se: um segredo dos games a cada 2 dias"), sem parar a narração nem quebrar o loop.
+- Título com até 50 caracteres, nome do jogo no começo ou no meio, promessa que o vídeo cumpre.
+- Descrição termina com uma pergunta fácil de responder, para puxar comentário.
+- Mudar uma coisa por vez (gancho, duração ou tema) e comparar depois de pelo menos 6 vídeos. Um vídeo só não prova nada.
+- Tema que passar da média ganha continuação em outro jogo, com fato novo.
+- Nunca comprar views ou inscritos, trocar inscrição, repetir vídeo ou usar título enganoso: derruba o canal e a monetização.
+
+## Arte original, regra reforçada
+- Não desenhar, modelar nem animar personagens, inimigos, cenários, objetos marcantes, logos ou telas do jogo citado, nem versões "parecidas" com cor ou detalhe trocado. O jogo aparece só pelo nome, na narração e na legenda.
+- Explicar a ideia com elementos próprios, de forma, cor e nome diferentes. Exemplos: short 03, limite de pixels mostrado com uma personagem original (uma mergulhadora, por exemplo), sem bigode nem boné; short 04, um bicho inventado com altura e comprimento trocados; short 06, setas e formas geométricas em um labirinto próprio.
+- Não usar música, efeitos sonoros ou falas dos jogos. Não recontar a história do jogo: contar como ele foi feito.
