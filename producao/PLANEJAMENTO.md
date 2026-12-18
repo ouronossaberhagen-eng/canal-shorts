@@ -4,9 +4,9 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 
 | Nº | Data | Tema | Ideia visual | Status |
 |---|---|---|---|---|
-| 01 | qua 16/12/2026 | Space Invaders: o limite que criou a dificuldade | pixel art 2D | agendado |
+| 01 | qua 16/12/2026 | Space Invaders: o limite que criou a dificuldade | pixel art 2D | publicado |
 | 02 | sex 18/12/2026 | Silent Hill: a névoa escondia um problema | 3D low-poly PS1 | agendado |
-| 03 | seg 21/12/2026 | Por que o herói de plataforma mais famoso tem bigode e boné | grade de pixels sendo pintada | a verificar |
+| 03 | seg 21/12/2026 | Por que o herói de plataforma mais famoso tem bigode e boné | grade de pixels sendo pintada em papel quadriculado | produzido |
 | 04 | qua 23/12/2026 | Minecraft: o monstro que nasceu de um modelo de porco errado | voxels | a verificar |
 | 05 | sex 25/12/2026 | Código Konami: o atalho de teste que ficou no jogo | controle e botões gigantes | a verificar |
 | 06 | seg 28/12/2026 | Pac-Man: cada fantasma persegue de um jeito | labirinto visto de cima, com setas | a verificar |

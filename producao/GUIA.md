@@ -27,6 +27,7 @@
 Os caminhos dentro dos scripts são da máquina onde foram feitos; ajuste antes de rodar.
 - `short_01/v.py`: pixel art 2D em numpy. `banner.py`: banner do canal.
 - `short_02/p.html` + `v2.py`: cena 3D em three.js 0.160 filmada quadro a quadro no Chrome.
+- `short_03/say3.py` + `hear3.py` + `v3.py`: grade de pixels pintada em papel quadriculado, personagem original. "pixels" se escreve "píkseus" e "1981" como "mil novecentos e oitentaeum" para a voz sair certa.
 
 ## Publicação
 - Arquivo em `videos/short_NN_tema_vX.Y.mp4`. Se refizer, suba a versão no nome.

@@ -6,6 +6,7 @@ Vídeos e material de produção do canal [Ouronos](https://www.youtube.com/@our
 |---|---|---|---|
 | 01 | `videos/short_01_space_invaders_v1.0.mp4` | Space Invaders: a dificuldade que nasceu de um limite | 1.0 |
 | 02 | `videos/short_02_silent_hill_nevoa_v1.0.mp4` | Silent Hill: a névoa que escondia um problema | 1.0 |
+| 03 | `videos/short_03_bigode_pixels_v1.0.mp4` | O bigode do Mário: economia de pixels | 1.0 |
 
 Planejamento: [`producao/PLANEJAMENTO.md`](producao/PLANEJAMENTO.md)
 
