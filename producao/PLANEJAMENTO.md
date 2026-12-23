@@ -53,3 +53,6 @@ Um por mês, separado dos shorts (a tarefa dos shorts não mexe nesta tabela). O
 - Narração sempre com a voz do guia, nunca com a voz do Ouronos. Nunca inventar história dele.
 - Aprovação: o longo só é agendado com o ok do Ouronos para aquele vídeo.
 - Na renovação mensal (dia 27), preencher também a linha do longo do mês seguinte, com tema ligado aos shorts que foram melhor, sempre em um sábado entre os dias 15 e 21. Contar no limite de 20 posts do Metricool.
+
+## Foco atual
+Decisão do Ouronos em 23/12/2026: só YouTube por enquanto, juntando bastante conteúdo. TikTok e Instagram ficam para depois, quando ele pedir. Não publicar nem sugerir outras redes até lá.
