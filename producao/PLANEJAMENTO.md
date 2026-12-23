@@ -6,9 +6,9 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 |---|---|---|---|---|
 | 01 | qua 16/12/2026 | Space Invaders: o limite que criou a dificuldade | pixel art 2D | publicado |
 | 02 | sex 18/12/2026 | Silent Hill: a névoa escondia um problema | 3D low-poly PS1 | publicado |
-| 03 | seg 21/12/2026 | Por que o herói de plataforma mais famoso tem bigode e boné | grade de pixels sendo pintada em papel quadriculado | agendado |
+| 03 | seg 21/12/2026 | Por que o herói de plataforma mais famoso tem bigode e boné | grade de pixels sendo pintada em papel quadriculado | publicado |
 | 04 | qua 23/12/2026 | Minecraft: o monstro que nasceu de um modelo de porco errado | voxels | agendado |
-| 05 | sex 25/12/2026 | Código Konami: o atalho de teste que ficou no jogo | controle e botões gigantes | a verificar |
+| 05 | sex 25/12/2026 | Código Konami: o atalho de teste que ficou no jogo | controle e botões gigantes | agendado |
 | 06 | seg 28/12/2026 | Pac-Man: cada fantasma persegue de um jeito | labirinto visto de cima, com setas | a verificar |
 | 07 | qua 30/12/2026 | Bastidor do Magic Zone: zonas que mudam as regras | cartas e zonas | a produzir, roteiro em HISTORIA_MAGIC_ZONE.md |
 | 08 | sex 01/01/2027 | Street Fighter II: o combo que nasceu sem querer | luta em silhueta, linha do tempo de quadros | a verificar |
