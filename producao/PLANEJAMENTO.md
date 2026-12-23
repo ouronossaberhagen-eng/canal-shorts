@@ -56,3 +56,8 @@ Um por mês, separado dos shorts (a tarefa dos shorts não mexe nesta tabela). O
 
 ## Foco atual
 Decisão do Ouronos em 23/12/2026: só YouTube por enquanto, juntando bastante conteúdo. TikTok e Instagram ficam para depois, quando ele pedir. Não publicar nem sugerir outras redes até lá.
+
+Lembrete de migração para o TikTok:
+- Quando o short 20 for publicado (previsto para 29/01/2027), avisar o Ouronos que já dá para abrir o TikTok, com os 5 temas que foram melhor.
+- Antes disso, se algum short passar de 50 mil visualizações, avisar logo, para ele decidir se abre o TikTok mais cedo.
+- Só avisar. Não criar conta, não conectar e não publicar em outra rede sem ele pedir.
