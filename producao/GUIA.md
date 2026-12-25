@@ -30,6 +30,7 @@ Os caminhos dentro dos scripts são da máquina onde foram feitos; ajuste antes 
 - `short_03/say3.py` + `hear3.py` + `v3.py`: grade de pixels pintada em papel quadriculado, personagem original. "pixels" se escreve "píkseus" e "1981" como "mil novecentos e oitentaeum" para a voz sair certa.
 - `short_04/say4.py` + `hear4.py` + `p4.html` + `v4.py`: bicho original em voxels finos (three.js 0.160.0, `three.min.js` na mesma pasta), com altura e comprimento parametrizados, montagem e explosão. Para a voz: "Críper", "Máincraft", "Nótch".
 - `short_05/say5.py` + `hear5.py` + `v5.py`: controle original de botões redondos gigantes em formas planas com sombra dura, sequência acesa no tempo da fala. Para a voz: "Kazuíssa Rashimôto", "Konâmi", "Grádius"; "em Contra" só sai certo como "Mais tarde, em Cóntra".
+- `short_06/say6.py` + `hear6.py` + `v6.py`: labirinto próprio em linhas de neon com brilho, quatro formas geométricas que seguem as regras de alvo reais (simulação por cena; a do laranja é roteirizada com a regra de 8 casas). Para a voz: "Pécmen", "Tôru Iuatâni". O Whisper corta palavras na emenda de 25 s: conferir o áudio final em trechos que terminem em pausa.
 
 ## Publicação
 - Arquivo em `videos/short_NN_tema_vX.Y.mp4`. Se refizer, suba a versão no nome.
