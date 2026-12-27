@@ -16,6 +16,26 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 | 10 | qua 06/01/2027 | GTA: o bug da polícia que mudou o projeto | cidade vista de cima | a verificar |
 | 11 | sex 08/01/2027 | Crash Bandicoot: os truques para caber no PS1 | memória como caixas empilhadas | a verificar |
 | 12 | seg 11/01/2027 | E.T. do Atari: os cartuchos enterrados no deserto | corte do solo em camadas | a verificar |
+| 13 | qua 13/01/2027 | Pong: o exercício de treino que travou de tanta ficha | máquina de fichas transbordando, formas planas | a verificar |
+| 14 | sex 15/01/2027 | O número por trás: 300 bytes, o espaço que sobrou para o Pokémon secreto | número gigante + bytes como grãos numa caixa quase cheia | a verificar |
+| 15 | seg 18/01/2027 | Tetris: o primeiro não tinha gráficos, só letras | terminal de texto verde, blocos feitos de colchetes | a verificar |
+| 16 | qua 20/01/2027 | O número por trás: 0, as salas uma em cima da outra no Doom | número gigante + planta baixa 2D que se ergue em alturas | a verificar |
+| 17 | sex 22/01/2027 | Bastidor do Magic Zone (tema a definir com o Ouronos) | arte original roxo, dourado e ciano | depende de informação do Ouronos |
+| 18 | seg 25/01/2027 | O número por trás: 22, a fase que travava o Donkey Kong (e só foi vencida em 2025) | número gigante + contador que estoura | a verificar |
+| 19 | qua 27/01/2027 | Prince of Persia: o herói corria como o irmão do criador | rotoscopia: silhueta traçada sobre quadros de filme | a verificar |
+| 20 | sex 29/01/2027 | O número por trás: 30 segundos, a frase mais citada (e mal entendida) de Halo | número gigante + cronômetro que muda de cenário | a verificar |
+
+Pistas da checagem rápida de 27/12 (ainda conferir em duas fontes antes do roteiro):
+- 13: Allan Alcorn fez Pong como exercício de treino; a máquina de teste parou porque a caixa de fichas encheu (IEEE Spectrum, Computer History Museum).
+- 14: Shigeki Morimoto pôs o Mew no fim, nos cerca de 300 bytes livres depois de tirar as ferramentas de teste (Iwata Asks HeartGold/SoulSilver).
+- 15: a primeira versão no Elektronika 60 desenhava as peças com caracteres de texto (tetris.com).
+- 16: o motor do Doom usa mapa 2D com alturas; não existe sala sobre sala (Doom Wiki, PC Gamer com os criadores).
+- 18: a tela da fase 22 vem de um estouro no contador de tempo; o jogador Kosmic passou dela em 2025 (Nintendo Life, GamesRadar). Conferir os detalhes técnicos.
+- 19: Jordan Mechner filmou o irmão David correndo e pulando e traçou os quadros (diários de Mechner, Game Developer).
+- 20: Jaime Griesemer diz que a frase é usada ao contrário do que ele quis dizer: o contexto muda o tempo todo (Engadget, 2011). Contar o sentido certo.
+- Descartados por serem mito ou disputa: nuvens e arbustos iguais no Super Mario Bros. (só parte dos gráficos é compartilhada) e o "SEGA" do Sonic ocupando 1/8 do cartucho (números não batem).
+
+Janeiro/2027: 13 shorts + 1 longo = 14 posts, dentro do limite de 20.
 
 ## Rotina de cada vídeo
 1. Conferir o fato em pelo menos duas fontes, de preferência com entrevista de quem fez o jogo. Se for mito ou versão disputada, trocar o tema ou dizer isso no vídeo.
@@ -38,7 +58,8 @@ Todo dia 27 o planejamento do mês seguinte é renovado sozinho, sempre com algo
 
 | Mês | Novidade | Resultado |
 |---|---|---|
-| dez/2026 | Estreia: limites que viraram mecânica (pixel art 2D e 3D estilo PS1) | em andamento |
+| dez/2026 | Estreia: limites que viraram mecânica (pixel art 2D e 3D estilo PS1) | encerrado em 27/12: Metricool ainda sem números dos vídeos; único dado é o short 01 com 842 views no 1º dia. Sem conclusão. |
+| jan/2027 | Quadro "O número por trás": o vídeo abre com um número gigante na tela e conta o que ele significa (shorts 14, 16, 18 e 20) | em andamento |
 
 ## Vídeo longo do mês
 Um por mês, separado dos shorts (a tarefa dos shorts não mexe nesta tabela). Objetivo: somar horas assistidas e mostrar quem faz os jogos.

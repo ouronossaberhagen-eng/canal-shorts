@@ -9,6 +9,13 @@
 - Todo fato conferido em fontes antes da narração. Entrevista com quem fez o jogo vale mais que lista de curiosidades.
 - 1 a cada 5 ou 6 vídeos pode ser bastidor ou design do Magic Zone, em formato de curiosidade.
 
+## Quadro "O número por trás" (desde jan/2027)
+- Quadro fixo do título: "O número por trás: ...". Cerca de 1 a cada 3 vídeos do mês.
+- Quadro 1 já mostra o número gigante, em movimento (contando, girando ou batendo na tela). A primeira frase diz o número e a surpresa.
+- O vídeo explica de onde veio o número, com fonte de quem fez o jogo sempre que houver.
+- Loop: a última frase volta ao número.
+- Número em tipografia própria (Poppins Bold), sem logo, tela ou fonte do jogo. Arte do resto do vídeo segue a regra de técnica diferente do anterior.
+
 ## Estilo
 - Imagem em 270x480 ampliada 4x sem suavização, com linhas de varredura leves.
 - Legenda em Poppins Bold, 1 a 4 palavras por vez, contorno escuro, centro em y = 1310 a 1330. Branco; amarelo (255,214,64) no destaque.
