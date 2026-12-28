@@ -10,6 +10,7 @@ Vídeos e material de produção do canal [Ouronos](https://www.youtube.com/@our
 | 04 | `videos/short_04_creeper_porco_v1.0.mp4` | Minecraft: o Creeper era para ser um porco | 1.0 |
 | 05 | `videos/short_05_codigo_konami_v1.0.mp4` | Código Konami: o atalho de um programador que não zerava Gradius | 1.0 |
 | 06 | `videos/short_06_pacman_fantasmas_v1.0.mp4` | Pac-Man: cada fantasma persegue de um jeito | 1.0 |
+| 07 | `videos/short_07_magic_zone_zonas_v1.0.mp4` | Magic Zone: o melhor deck não garante a vitória | 1.0 |
 
 Planejamento: [`producao/PLANEJAMENTO.md`](producao/PLANEJAMENTO.md)
 
