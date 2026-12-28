@@ -10,7 +10,7 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 | 04 | qua 23/12/2026 | Minecraft: o monstro que nasceu de um modelo de porco errado | voxels | publicado |
 | 05 | sex 25/12/2026 | Código Konami: o atalho de teste que ficou no jogo | controle e botões gigantes | publicado |
 | 06 | seg 28/12/2026 | Pac-Man: cada fantasma persegue de um jeito | labirinto próprio em neon visto de cima, formas geométricas | agendado |
-| 07 | qua 30/12/2026 | Bastidor do Magic Zone: zonas que mudam as regras | tabuleiro isométrico em pixel art, zonas que giram de cor, cartas genéricas | produzido |
+| 07 | qua 30/12/2026 | Bastidor do Magic Zone: zonas que mudam as regras | tabuleiro isométrico em pixel art, zonas que giram de cor, cartas genéricas | agendado |
 | 08 | sex 01/01/2027 | Street Fighter II: o combo que nasceu sem querer | luta em silhueta, linha do tempo de quadros | a verificar |
 | 09 | seg 04/01/2027 | Resident Evil: a porta que escondia o carregamento | porta 3D em primeira pessoa | a verificar |
 | 10 | qua 06/01/2027 | GTA: o bug da polícia que mudou o projeto | cidade vista de cima | a verificar |
