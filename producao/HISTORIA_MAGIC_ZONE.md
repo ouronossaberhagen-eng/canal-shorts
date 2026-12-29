@@ -22,3 +22,20 @@ Visual: arte original no clima do Magic Zone (roxo, dourado, ciano), sem inventa
 
 ## Uso no longo L01
 Bloco final, de cerca de 1 minuto: "o limite que o próprio criador escolheu". Os outros blocos falam de limites da máquina; este fala de um limite escolhido pelo designer.
+
+## A carta Ventania, contada pelo Ouronos (29/12/2026), para o short 17
+- Durante o desenvolvimento, a Ventania passou por uma reformulação significativa.
+- Versão original: a habilidade só empurrava cartas inimigas para zonas vizinhas.
+- Versão atual: movimenta todas as cartas em campo, aliadas e inimigas, e ganha Poder para cada carta movimentada durante a rodada.
+- Efeito da mudança: de ferramenta simples de controle virou peça estratégica para decks de movimento, com mais combinações e melhor uso das mecânicas que diferenciam o Magic Zone.
+
+### Roteiro do short 17 (cerca de 30 s)
+1. Essa carta de Magic Zone empurrava inimigos. Hoje ela move o campo inteiro.
+2. No começo, a Ventania só jogava cartas inimigas para a zona vizinha. Uma ferramenta de controle.
+3. O criador mudou a regra: agora ela move todas as cartas em campo, as suas também.
+4. E ganha Poder para cada carta que se moveu na rodada.
+5. Aí ela deixou de ser só controle e virou o centro dos decks de movimento.
+6. Mais combinações, usando o que deixa o jogo diferente: as zonas.
+7. Tudo porque essa carta... (emenda na frase 1)
+
+Não mostrar valores de Poder nem textos de carta que não estejam no jogo. Narração com a voz do guia.

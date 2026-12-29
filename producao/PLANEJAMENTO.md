@@ -20,7 +20,7 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 | 14 | sex 15/01/2027 | O número por trás: 300 bytes, o espaço que sobrou para o Pokémon secreto | número gigante + bytes como grãos numa caixa quase cheia | a verificar |
 | 15 | seg 18/01/2027 | Tetris: o primeiro não tinha gráficos, só letras | terminal de texto verde, blocos feitos de colchetes | a verificar |
 | 16 | qua 20/01/2027 | O número por trás: 0, as salas uma em cima da outra no Doom | número gigante + planta baixa 2D que se ergue em alturas | a verificar |
-| 17 | sex 22/01/2027 | Bastidor do Magic Zone (tema a definir com o Ouronos) | arte original roxo, dourado e ciano | depende de informação do Ouronos |
+| 17 | sex 22/01/2027 | Bastidor do Magic Zone: a carta Ventania que mudou de função | setas de vento movendo cartas entre zonas, contador de Poder subindo; roxo, dourado e ciano | a produzir, roteiro em HISTORIA_MAGIC_ZONE.md |
 | 18 | seg 25/01/2027 | O número por trás: 22, a fase que travava o Donkey Kong (e só foi vencida em 2025) | número gigante + contador que estoura | a verificar |
 | 19 | qua 27/01/2027 | Prince of Persia: o herói corria como o irmão do criador | rotoscopia: silhueta traçada sobre quadros de filme | a verificar |
 | 20 | sex 29/01/2027 | O número por trás: 30 segundos, a frase mais citada (e mal entendida) de Halo | número gigante + cronômetro que muda de cenário | a verificar |
