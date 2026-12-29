@@ -8,6 +8,7 @@
 - Cada vídeo com cenas e técnica visual diferentes do anterior.
 - Todo fato conferido em fontes antes da narração. Entrevista com quem fez o jogo vale mais que lista de curiosidades.
 - 1 a cada 5 ou 6 vídeos pode ser bastidor ou design do Magic Zone, em formato de curiosidade.
+- Bastidor do Magic Zone em formato "antes e depois" (escolhido em 29/12/2026 por dar mais retenção): gancho com o contraste na primeira frase ("empurrava inimigos, hoje move o campo inteiro"), meio com a versão antiga e a mudança, fim com o motivo, emendando no gancho. Na renovação mensal, pedir ao Ouronos uma carta, zona ou regra que mudou durante o desenvolvimento, e por quê. Só usar o que ele contar.
 
 ## Quadro "O número por trás" (desde jan/2027)
 - Quadro fixo do título: "O número por trás: ...". Cerca de 1 a cada 3 vídeos do mês.
