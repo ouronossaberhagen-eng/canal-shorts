@@ -40,6 +40,7 @@ Os caminhos dentro dos scripts são da máquina onde foram feitos; ajuste antes 
 - `short_05/say5.py` + `hear5.py` + `v5.py`: controle original de botões redondos gigantes em formas planas com sombra dura, sequência acesa no tempo da fala. Para a voz: "Kazuíssa Rashimôto", "Konâmi", "Grádius"; "em Contra" só sai certo como "Mais tarde, em Cóntra".
 - `short_06/say6.py` + `hear6.py` + `v6.py`: labirinto próprio em linhas de neon com brilho, quatro formas geométricas que seguem as regras de alvo reais (simulação por cena; a do laranja é roteirizada com a regra de 8 casas). Para a voz: "Pécmen", "Tôru Iuatâni". O Whisper corta palavras na emenda de 25 s: conferir o áudio final em trechos que terminem em pausa.
 - `short_07/say7.py` + `hear7.py` + `v7.py`: tabuleiro isométrico 3x3 em pixel art, zonas roxo, dourado e ciano com símbolos próprios que viram e trocam de cor, cartas genéricas. Para a voz: "Méjiquizôun" (Magic Zone), "déqui" (deck).
+- `short_08/say8.py` + `hear8.py` + `v8.py`: lutadores originais em silhueta preta com contorno de luz, vetor suave em 1080x1920 (sem pixel art), pôr do sol próprio, linha do tempo de quadros com a janela do comando. Para a voz: "Strít Fáiter Dois", "Akíra Nishitâni", "mil novecentos e noventaeum"; "apareceu" saía "aparecer", troquei por "surgiu".
 
 ## Publicação
 - Arquivo em `videos/short_NN_tema_vX.Y.mp4`. Se refizer, suba a versão no nome.

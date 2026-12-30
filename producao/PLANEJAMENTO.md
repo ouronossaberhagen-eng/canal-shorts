@@ -9,9 +9,9 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 | 03 | seg 21/12/2026 | Por que o herói de plataforma mais famoso tem bigode e boné | grade de pixels sendo pintada em papel quadriculado | publicado |
 | 04 | qua 23/12/2026 | Minecraft: o monstro que nasceu de um modelo de porco errado | voxels | publicado |
 | 05 | sex 25/12/2026 | Código Konami: o atalho de teste que ficou no jogo | controle e botões gigantes | publicado |
-| 06 | seg 28/12/2026 | Pac-Man: cada fantasma persegue de um jeito | labirinto próprio em neon visto de cima, formas geométricas | agendado |
+| 06 | seg 28/12/2026 | Pac-Man: cada fantasma persegue de um jeito | labirinto próprio em neon visto de cima, formas geométricas | publicado |
 | 07 | qua 30/12/2026 | Bastidor do Magic Zone: zonas que mudam as regras | tabuleiro isométrico em pixel art, zonas que giram de cor, cartas genéricas | agendado |
-| 08 | sex 01/01/2027 | Street Fighter II: o combo que nasceu sem querer | luta em silhueta, linha do tempo de quadros | a verificar |
+| 08 | sex 01/01/2027 | Street Fighter II: o combo que nasceu sem querer | luta em silhueta, linha do tempo de quadros | agendado |
 | 09 | seg 04/01/2027 | Resident Evil: a porta que escondia o carregamento | porta 3D em primeira pessoa | a verificar |
 | 10 | qua 06/01/2027 | GTA: o bug da polícia que mudou o projeto | cidade vista de cima | a verificar |
 | 11 | sex 08/01/2027 | Crash Bandicoot: os truques para caber no PS1 | memória como caixas empilhadas | a verificar |
