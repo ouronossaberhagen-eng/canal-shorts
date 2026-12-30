@@ -55,6 +55,17 @@ Ponto de partida em 17/12/2026: short 01 com 842 visualizações em menos de 1 d
 - Tema que passar da média ganha continuação em outro jogo, com fato novo.
 - Nunca comprar views ou inscritos, trocar inscrição, repetir vídeo ou usar título enganoso: derruba o canal e a monetização.
 
+## Estratégia bola de neve (a partir do short 08)
+Pedido do Ouronos em 29/12/2026. Vale para todo short ainda não agendado; os já agendados ficam como estão.
+- Gancho acima de tudo: o YouTube mostra cada short primeiro a um grupo pequeno e só amplia se a pessoa assiste em vez de pular. A cada 6 vídeos, comparar no YouTube Studio o "escolheram assistir" de cada short e copiar o jeito do gancho que for melhor.
+- Dobrar o que funciona: short acima da média ganha 2 ou 3 continuações nas renovações seguintes, com outro jogo e fato novo, de preferência como episódio de uma série.
+- Séries com nome no título ("O número por trás: ..."). Uma série nova só entra quando for a novidade do mês.
+- Funil para o vídeo longo: cada short deve apontar para o vídeo longo do mesmo tema. Os últimos 5 segundos trazem um aviso visual curto ("história completa no vídeo do canal"), sem parar a narração nem quebrar o loop. Na entrega, dizer ao Ouronos qual longo ligar em "Vídeo relacionado" no YouTube Studio (o Metricool não tem esse campo). Se o longo ainda não saiu, avisar para ligar quando sair.
+- O longo cumpre a promessa do short nos primeiros 10 segundos.
+- Temas atemporais (como o jogo foi feito) acima de notícia: continuam somando views por meses.
+- Nunca apagar e repostar um short: o YouTube trata como spam.
+- Inscrito pesa menos que retenção. O convite visual continua, mas a prioridade é o vídeo segurar quem chega.
+
 ## Arte original, regra reforçada
 - Não desenhar, modelar nem animar personagens, inimigos, cenários, objetos marcantes, logos ou telas do jogo citado, nem versões "parecidas" com cor ou detalhe trocado. O jogo aparece só pelo nome, na narração e na legenda.
 - Explicar a ideia com elementos próprios, de forma, cor e nome diferentes. Exemplos: short 03, limite de pixels mostrado com uma personagem original (uma mergulhadora, por exemplo), sem bigode nem boné; short 04, um bicho inventado com altura e comprimento trocados; short 06, setas e formas geométricas em um labirinto próprio.

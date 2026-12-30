@@ -61,8 +61,8 @@ Todo dia 27 o planejamento do mês seguinte é renovado sozinho, sempre com algo
 | dez/2026 | Estreia: limites que viraram mecânica (pixel art 2D e 3D estilo PS1) | encerrado em 27/12: Metricool ainda sem números dos vídeos; único dado é o short 01 com 842 views no 1º dia. Sem conclusão. |
 | jan/2027 | Quadro "O número por trás": o vídeo abre com um número gigante na tela e conta o que ele significa (shorts 14, 16, 18 e 20) | em andamento |
 
-## Vídeo longo do mês
-Um por mês, separado dos shorts (a tarefa dos shorts não mexe nesta tabela). Objetivo: somar horas assistidas e mostrar quem faz os jogos.
+## Vídeos longos
+Separados dos shorts (a tarefa dos shorts não mexe nesta tabela). Objetivo: somar horas assistidas e mostrar quem faz os jogos. Até jan/2027, um por mês; a partir de fev/2027, dois por mês (pedido do Ouronos em 29/12/2026). Cada longo junta os temas de shorts que foram melhor, e esses shorts apontam para ele em "Vídeo relacionado" (ver GUIA, estratégia bola de neve).
 
 | Nº | Data | Tema | Parte do Ouronos | Status |
 |---|---|---|---|---|
@@ -73,7 +73,7 @@ Um por mês, separado dos shorts (a tarefa dos shorts não mexe nesta tabela). O
 - Não é colagem de shorts: cada bloco precisa de roteiro ampliado, contexto novo e cenas horizontais próprias.
 - Narração sempre com a voz do guia, nunca com a voz do Ouronos. Nunca inventar história dele.
 - Aprovação: o longo só é agendado com o ok do Ouronos para aquele vídeo.
-- Na renovação mensal (dia 27), preencher também a linha do longo do mês seguinte, com tema ligado aos shorts que foram melhor, sempre em um sábado entre os dias 15 e 21. Contar no limite de 20 posts do Metricool.
+- Na renovação mensal (dia 27), preencher também as linhas dos longos do mês seguinte, com temas ligados aos shorts que foram melhor: um em um sábado entre os dias 1 e 7 e outro em um sábado entre os dias 15 e 21. Contar no limite de 20 posts do Metricool.
 
 ## Foco atual
 Decisão do Ouronos em 23/12/2026: só YouTube por enquanto, juntando bastante conteúdo. TikTok e Instagram ficam para depois, quando ele pedir. Não publicar nem sugerir outras redes até lá.
