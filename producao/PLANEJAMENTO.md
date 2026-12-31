@@ -1,6 +1,12 @@
 # Planejamento do canal Ouronos
 
-Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metricool: até 20 posts por mês.
+Ritmo: limitado pelo Metricool grátis, que em 30/12/2026 passou a aceitar só 4 vídeos de YouTube por mês ("Due to high demand, Metricool Free accounts can temporarily publish 4 YouTube videos a month"). O Ouronos não quer subir nada à mão.
+
+## Regra do limite mensal (vale enquanto o aviso existir)
+- No máximo 4 vídeos de YouTube por mês no Metricool, contando shorts e o vídeo longo, publicados ou agendados.
+- Ordem do mês: shorts às sextas, 16h; o longo no sábado entre os dias 15 e 21 ocupa uma das 4 vagas. Sem vaga no mês, usar a primeira sexta livre do mês seguinte.
+- Nunca agendar um 5º vídeo no mês: ele falha. Se algum post aparecer com status ERROR, avisar o Ouronos e reagendar na próxima vaga.
+- Se o Metricool voltar a aceitar mais (post passa do 4º no mês sem erro, ou o Ouronos assinar um plano pago), voltar ao ritmo de segunda, quarta e sexta.
 
 | Nº | Data | Tema | Ideia visual | Status |
 |---|---|---|---|---|
@@ -10,20 +16,20 @@ Ritmo: segunda, quarta e sexta, 16h (America/Sao_Paulo). Plano grátis do Metric
 | 04 | qua 23/12/2026 | Minecraft: o monstro que nasceu de um modelo de porco errado | voxels | publicado |
 | 05 | sex 25/12/2026 | Código Konami: o atalho de teste que ficou no jogo | controle e botões gigantes | publicado |
 | 06 | seg 28/12/2026 | Pac-Man: cada fantasma persegue de um jeito | labirinto próprio em neon visto de cima, formas geométricas | publicado |
-| 07 | qua 30/12/2026 | Bastidor do Magic Zone: zonas que mudam as regras | tabuleiro isométrico em pixel art, zonas que giram de cor, cartas genéricas | agendado |
+| 07 | sex 08/01/2027 | Bastidor do Magic Zone: zonas que mudam as regras | tabuleiro isométrico em pixel art, zonas que giram de cor, cartas genéricas | agendado (reagendado: falhou em 30/12 pelo limite do Metricool) |
 | 08 | sex 01/01/2027 | Street Fighter II: o combo que nasceu sem querer | luta em silhueta, linha do tempo de quadros | agendado |
-| 09 | seg 04/01/2027 | Resident Evil: a porta que escondia o carregamento | porta 3D em primeira pessoa | a verificar |
-| 10 | qua 06/01/2027 | GTA: o bug da polícia que mudou o projeto | cidade vista de cima | a verificar |
-| 11 | sex 08/01/2027 | Crash Bandicoot: os truques para caber no PS1 | memória como caixas empilhadas | a verificar |
-| 12 | seg 11/01/2027 | E.T. do Atari: os cartuchos enterrados no deserto | corte do solo em camadas | a verificar |
-| 13 | qua 13/01/2027 | Pong: o exercício de treino que travou de tanta ficha | máquina de fichas transbordando, formas planas | a verificar |
-| 14 | sex 15/01/2027 | O número por trás: 300 bytes, o espaço que sobrou para o Pokémon secreto | número gigante + bytes como grãos numa caixa quase cheia | a verificar |
-| 15 | seg 18/01/2027 | Tetris: o primeiro não tinha gráficos, só letras | terminal de texto verde, blocos feitos de colchetes | a verificar |
-| 16 | qua 20/01/2027 | O número por trás: 0, as salas uma em cima da outra no Doom | número gigante + planta baixa 2D que se ergue em alturas | a verificar |
-| 17 | sex 22/01/2027 | Bastidor do Magic Zone: a carta Ventania que mudou de função | setas de vento movendo cartas entre zonas, contador de Poder subindo; roxo, dourado e ciano | a produzir, roteiro em HISTORIA_MAGIC_ZONE.md |
-| 18 | seg 25/01/2027 | O número por trás: 22, a fase que travava o Donkey Kong (e só foi vencida em 2025) | número gigante + contador que estoura | a verificar |
-| 19 | qua 27/01/2027 | Prince of Persia: o herói corria como o irmão do criador | rotoscopia: silhueta traçada sobre quadros de filme | a verificar |
-| 20 | sex 29/01/2027 | O número por trás: 30 segundos, a frase mais citada (e mal entendida) de Halo | número gigante + cronômetro que muda de cenário | a verificar |
+| 09 | sex 22/01/2027 | Resident Evil: a porta que escondia o carregamento | porta 3D em primeira pessoa | a verificar |
+| 10 | sex 05/02/2027 | GTA: o bug da polícia que mudou o projeto | cidade vista de cima | a verificar |
+| 11 | sex 12/02/2027 | Crash Bandicoot: os truques para caber no PS1 | memória como caixas empilhadas | a verificar |
+| 12 | sex 26/02/2027 | E.T. do Atari: os cartuchos enterrados no deserto | corte do solo em camadas | a verificar |
+| 13 | data pela regra do limite | Pong: o exercício de treino que travou de tanta ficha | máquina de fichas transbordando, formas planas | a verificar |
+| 14 | data pela regra do limite | O número por trás: 300 bytes, o espaço que sobrou para o Pokémon secreto | número gigante + bytes como grãos numa caixa quase cheia | a verificar |
+| 15 | data pela regra do limite | Tetris: o primeiro não tinha gráficos, só letras | terminal de texto verde, blocos feitos de colchetes | a verificar |
+| 16 | data pela regra do limite | O número por trás: 0, as salas uma em cima da outra no Doom | número gigante + planta baixa 2D que se ergue em alturas | a verificar |
+| 17 | data pela regra do limite | Bastidor do Magic Zone (CONFIRMAR com o Ouronos se a carta Ventania existe antes de produzir): a carta Ventania que mudou de função | setas de vento movendo cartas entre zonas, contador de Poder subindo; roxo, dourado e ciano | a produzir, roteiro em HISTORIA_MAGIC_ZONE.md |
+| 18 | data pela regra do limite | O número por trás: 22, a fase que travava o Donkey Kong (e só foi vencida em 2025) | número gigante + contador que estoura | a verificar |
+| 19 | data pela regra do limite | Prince of Persia: o herói corria como o irmão do criador | rotoscopia: silhueta traçada sobre quadros de filme | a verificar |
+| 20 | data pela regra do limite | O número por trás: 30 segundos, a frase mais citada (e mal entendida) de Halo | número gigante + cronômetro que muda de cenário | a verificar |
 
 Pistas da checagem rápida de 27/12 (ainda conferir em duas fontes antes do roteiro):
 - 13: Allan Alcorn fez Pong como exercício de treino; a máquina de teste parou porque a caixa de fichas encheu (IEEE Spectrum, Computer History Museum).
